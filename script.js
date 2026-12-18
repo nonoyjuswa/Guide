@@ -1,22 +1,22 @@
     "use strict";
 
     const LINKS = {
-      drive: "#",
-      guide: "#",
-      qf01: "#",
+      drive: "https://drive.google.com/drive/folders/1i1yZfic4i6elsBklLs3e9IUXHK19WZsc",
+      guide: "https://www.canva.com/design/DAHZ3kgbvhs/idXvdiB5PEcmhWj2Uc8PwQ/view?utm_content=DAHZ3kgbvhs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h442cb9b165#13",
+      qf01: "https://docs.google.com/document/d/1m5QG0g_l0inVO5kgToi6ggn4wah7l3fs/edit?usp=drive_link&ouid=109901102042539584227&rtpof=true&sd=true",
       resume: "#",
-      affidavit: "#",
-      gform: "#",
-      gsheet: "#",
+      affidavit: "https://docs.google.com/document/d/1NnjZlI14i1SfaYW2WrrHyx0ZU7wNOV0L/edit?usp=drive_link&ouid=109901102042539584227&rtpof=true&sd=true",
+      gform: "https://docs.google.com/forms/d/e/1FAIpQLSewEtdbdWo1YHzFpLEsNbhfmCLkWeKi1h7JPVru8orI4TUySg/viewform",
+      gsheet: "https://docs.google.com/spreadsheets/d/1k7RjjF3yuCbHEbkx3NOS7jTFk3AoJQNuUggeY4-3NmY/edit?gid=0#gid=0",
       qf17: "#",
-      gdrive: "#",
-      agreement: "#",
-      plan: "#",
-      isatu: "#",
-      jobs180: "#",
-      philjob: "#",
-      opportunity: "#",
-      ojtconnect: "#"
+      gdrive: "https://drive.google.com/file/d/1sVOQzddjO386MjncIGwJ4LZRDOR4tDc9/view?usp=drive_link",
+      agreement: "https://docs.google.com/document/d/1xpHHcWQF_AKSfkDcT3hS-7Rq1I-wy8XZ/edit?usp=drive_link&ouid=109901102042539584227&rtpof=true&sd=true",
+      plan: "https://docs.google.com/document/d/1Ox_nlJ79Vslh0bDwmDTXV7ZBurl32SEo/edit?usp=drive_link&ouid=109901102042539584227&rtpof=true&sd=true",
+      isatu: "https://isatu.seemeconnect.com/jobseeker-register",
+      jobs180: "https://jobseekers.jobs180.com/registration",
+      philjob: "https://philjobnet.gov.ph/signup.aspx",
+      opportunity: "https://web.opportunity.wfglobal.org/",
+      ojtconnect: "https://ojtconnect.com/"
     };
 
     const STORAGE_KEY = "sip-requirements-checklist-v1";
