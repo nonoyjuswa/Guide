@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>SIP requirements checklist</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("sip-color-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (error) {
+      console.warn("Could not load saved color theme.", error);
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap" rel="stylesheet">
@@ -13,7 +23,13 @@
 <body>
   <main class="sheet">
     <header class="page-header">
-      <p class="eyebrow">Student internship programme</p>
+      <div class="header-top">
+        <p class="eyebrow">Student internship programme</p>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label"></span>
+        </button>
+      </div>
       <h1>SIP requirements</h1>
       <p class="intro">A quick checklist of what to prepare and how to submit it.</p>
       <p class="updated">
@@ -48,15 +64,17 @@
         <span class="section-kicker">3 requirements</span>
       </div>
       <p class="highlight-note">Only these 3 are required for now.</p>
+      <!-- TODO confirm: is a soft copy accepted for QF-SIP-01? -->
       <ol class="checklist" id="needed-list"></ol>
     </section>
 
     <section aria-labelledby="next-heading">
       <div class="section-heading">
         <h2 id="next-heading">Next year</h2>
-        <span class="section-kicker">Get ready when the time comes, as offices are closed for now.</span>
+        <span class="section-kicker">Offices are closed for now. Get ready for these when they reopen.</span>
       </div>
       <ol class="checklist" id="next-list"></ol>
+      <p class="closing-line">After this, your pre-internship requirements are complete. Congratulations!</p>
     </section>
 
     <footer class="page-footer">
