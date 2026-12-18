@@ -534,8 +534,12 @@
 
     .step-note {
       margin: 8px 0;
-      color: var(--muted);
-      font-size: 0.82rem;
+      padding: 8px 11px;
+      border-left: 3px solid var(--focus);
+      background: color-mix(in srgb, var(--mauve) 35%, transparent);
+      color: var(--ink);
+      font-size: 0.85rem;
+      font-weight: 600;
     }
 
     .extra-links {

@@ -29,6 +29,7 @@ const GUIDE_PAGES = {
   "internship-agreement-training-plan": 29,
   "career-portals": 33,
   "pre-internship-orientation": 16,
+  "medical-certificate": 17,
   "qf-sip-18": 35
 };
 
@@ -160,6 +161,20 @@ const requirements = [
     ]
   },
   {
+    id: "medical-certificate",
+    title: "Medical Certificate",
+    stage: "next",
+    badges: [{ text: "Submit to ILDO", type: "submit" }],
+    note: "The physical exam is done next year, together as a whole section. That's why the laboratory test should be done as soon as possible.",
+    steps: [
+      "Get a referral from the doctor for the laboratory test.",
+      "Schedule the Basic Psychological Test.",
+      "Take the physical exam (with the whole section).",
+      "Get your Medical Certificate.",
+      "Submit the Medical Certificate with the Psychological Testing Result through the {link:ildo|ILDO website}."
+    ]
+  },
+  {
     id: "qf-sip-18",
     title: "QF-SIP-18: Certificate of Completion of Pre-Internship Requirements",
     stage: "next",
@@ -240,6 +255,7 @@ function makeRequirement(requirement, index) {
   const sourceLine = requirement.source === false
     ? ""
     : `<p class="source-line">Source: ${makeSourceLink(requirement)}</p>`;
+  const note = requirement.note ? `<p class="step-note">${requirement.note}</p>` : "";
   const mustInclude = requirement.mustInclude
     ? `<div class="must-include"><strong>Must include</strong>${requirement.mustInclude.join(", ")}</div>`
     : "";
@@ -260,12 +276,13 @@ function makeRequirement(requirement, index) {
         <h3 class="requirement-title">${makeTitle(requirement)}</h3>
         ${sourceLine}
         ${badgeMarkup ? `<div class="badges">${badgeMarkup}</div>` : ""}
-        <button class="steps-toggle" type="button" aria-expanded="false" aria-controls="steps-${index}" data-steps-toggle>
+        <button class="steps-toggle" type="button" aria-expanded="false" aria-controls="steps-${requirement.id}" data-steps-toggle>
           Steps
         </button>
-        <div class="steps-panel" id="steps-${index}" inert>
+        <div class="steps-panel" id="steps-${requirement.id}" inert>
           <div class="steps-inner">
             <div class="steps-content">
+              ${note}
               <ol>${steps}</ol>
               ${mustInclude}
               ${extraLinks}
